@@ -1,0 +1,12 @@
+name: dispatch_env
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - fastapi
+  - networkx
+  - osmnx
+  - pydantic
+  - sqlalchemy
+  - uvicorn
+prefix: C:\Users\ztech.pk\miniconda3\envs\dispatch_env
